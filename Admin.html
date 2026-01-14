@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <!-- Same -->
+</head>
+<body>
+  <!-- Navbar -->
+
+  <section class="container my-5">
+    <h1>অ্যাডমিন ড্যাশবোর্ড</h1>
+    <div id="login-form">
+      <input type="password" id="password" placeholder="পাসওয়ার্ড">
+      <button onclick="login()">লগইন</button>
+    </div>
+    <div id="dashboard" style="display:none;">
+      <h2>মেম্বার আপডেট</h2>
+      <!-- Forms to add members/funds -->
+      <p>এখানে ডেটা এডিট কর।</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <script>
+    function login() {
+      if (document.getElementById('password').value === 'admin123') { // Change this
+        document.getElementById('login-form').style.display = 'none';
+        document.getElementById('dashboard').style.display = 'block';
+      } else {
+        alert('ভুল পাসওয়ার্ড');
+      }
+    }
+  </script>
+</body>
+</html>
